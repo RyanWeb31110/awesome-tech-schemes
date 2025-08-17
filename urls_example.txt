@@ -1,0 +1,10 @@
+# 示例URL文件
+# 每行一个URL，支持注释
+
+# 微信公众号文章示例
+https://mp.weixin.qq.com/s/0JxKxoB7pWkPdFTcfpUbMw
+
+# 你可以在这里添加更多的文章URL
+# https://juejin.cn/post/xxxxx
+# https://zhuanlan.zhihu.com/p/xxxxx
+# https://blog.csdn.net/xxxxx/article/details/xxxxx
